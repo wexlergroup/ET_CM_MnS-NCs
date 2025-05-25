@@ -20,7 +20,7 @@ Total:          /                  4.6835          100.00
 
 TOPOLOGICAL PROPERTIES:
 ------------------------------
-Total Number of Faces: 16
+Total Number of Faces: 8
 Total Number of Edges: 18
 Total Number of Corner (Vertices) Sites: 12
 
