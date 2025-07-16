@@ -1,7 +1,7 @@
 ============================================================
 WULFF SHAPE PROPERTIES ANALYSIS
 ============================================================
-Chemical potential (Delta_mu): -1.4 eV
+Chemical potential (Delta_mu): -1.0 eV
 System: ZB-MnS
 ------------------------------------------------------------
 
@@ -10,12 +10,12 @@ SURFACE PROPERTIES TABLE:
 Miller Index    Surface Energy     Surface Area    Area Fraction  
 (hkl)           (J/m²)             ()              (%)            
 --------------------------------------------------------------------------------
-( 1  0  0)      1.864800           0.0000          0.0000         
-( 1  1  0)      0.611439           7.4956          59.1694        
-( 1  1  1)      1.666120           0.0000          0.0000         
-(-1 -1 -1)      0.817173           5.1724          40.8306        
+( 1  0  0)      1.663767           0.0000          0.0000         
+( 1  1  0)      0.611446           5.5326          51.6816        
+( 1  1  1)      1.782131           0.0000          0.0000         
+(-1 -1 -1)      0.701150           5.1725          48.3184        
 --------------------------------------------------------------------------------
-Total:          /                  12.6680         100.00         
+Total:          /                  10.7051         100.00         
 ================================================================================
 
 TOPOLOGICAL PROPERTIES:
@@ -26,13 +26,13 @@ Total Number of Corner (Vertices) Sites: 12
 
 GEOMETRIC PROPERTIES:
 ------------------------------
-Total Surface Energy: 8.809841 J/m²
-Weighted Surface Energy: 0.695441 J/m²
-Volume: 2.936614 ()
+Total Surface Energy: 7.009609 J/m²
+Weighted Surface Energy: 0.654790 J/m²
+Volume: 2.336536 ()
 
 SHAPE ANALYSIS:
 ------------------------------
-Shape Factor: 6.177457
-Anisotropy: 0.145408
-Effective Radius: 0.888354 ()
+Shape Factor: 6.079626
+Anisotropy: 0.068459
+Effective Radius: 0.823180 ()
 
