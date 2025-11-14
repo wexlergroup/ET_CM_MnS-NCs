@@ -1,4 +1,4 @@
-# ET-CM-PMnS-NCs
+# ET-CM-MnS-NCs
 
 This repository contains the data and python scripts used for analyzing the results of the study *Equilibrium Thermochemistry and Crystallographic Morphology of Polymorphic Manganese Sulfide Nanocrystals*, as presented in the associated research publication.
 
@@ -6,8 +6,8 @@ This repository contains the data and python scripts used for analyzing the resu
 To reproduce the figures and analyses:
 1. Clone the repository to your local machine and navigate into it:
     ```bash
-    git clone https://github.com/junchichen21/plots.git
-    cd plots
+    git clone https://github.com/junchichen21/ET-CM-MnS-NCs.git
+    cd ET-CM-MnS-NCs
     ```
 2. Ensure you have Python>=3.10 installed
 3. Create a virtual environment 
