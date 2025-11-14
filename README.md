@@ -1,4 +1,4 @@
-# Equilibrium Thermochemistry and Crystallographic Morphology of Polymorphic Manganese Sulfide Nanocrystals (data and plots)
+# Vacuum Wulff Constructions for Polymorphic MnS Nanocrystals
 
 This repository contains the data and plotting scripts used for analyzing the results of the study *Equilibrium Thermochemistry and Crystallographic Morphology of Polymorphic Manganese Sulfide Nanocrystals*, as presented in the associated research publication.
 
