@@ -1,7 +1,9 @@
+# Required Python packages for visualizing data of the work 
+# "Equilibrium Thermochemistry and Crystallographic Morphology of Polymorphic Manganese Sulfide Nanocrystals"
 ipykernel
 seaborn
 matplotlib
 openpyxl
 
-
+# Install the forked pymatgen version that modified for Wulff construction of zinc blende and wurtzite structures
 git+https://github.com/junchichen21/pymatgen.git@tmp/Wulff_construction_for_zinc-blende_and_wurtzite
