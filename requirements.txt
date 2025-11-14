@@ -1,0 +1,6 @@
+ipykernel
+seaborn
+matplotlib
+
+
+git+https://github.com/junchichen21/pymatgen.git@tmp/Wulff_construction_for_zinc-blende_and_wurtzite
