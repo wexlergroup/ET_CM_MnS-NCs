@@ -1,6 +1,6 @@
-# ET-CM-MnS-NCs
+# ET_CM_MnS-NCs
 
-This repository contains the data and python scripts used for analyzing the results of the study *Equilibrium Thermochemistry and Crystallographic Morphology of Polymorphic Manganese Sulfide Nanocrystals*, as presented in the associated research publication.
+This repository contains the data and python scripts used for analyzing the results of the study *Equilibrium Thermochemistry and Crystallographic Morphology of Manganese Sulfide Nanocrystals*, as presented in the associated research publication.
 
 ## Usage Instructions
 To reproduce the figures and analyses:
