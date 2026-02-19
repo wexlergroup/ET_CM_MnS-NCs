@@ -45,17 +45,17 @@ identical_hkl = {}
 recp = rs_MnS.lattice.reciprocal_lattice_crystallographic
 recp_symm_ops = rs_MnS.lattice.get_recp_symmetry_operation(1e-5)
 
-for idx, miller in enumerate(hkl_list):
+for idx, hkl in enumerate(hkl_list):
     planes = []
     for op in recp_symm_ops:
-        transformed_miller = tuple(int(x) for x in op.operate(miller))
-        if transformed_miller in all_hkl:
+        transformed_hkl = tuple(int(x) for x in op.operate(hkl))
+        if transformed_hkl in all_hkl:
             continue
         else:
-            all_hkl.append(transformed_miller)
-            planes.append(transformed_miller)
+            all_hkl.append(transformed_hkl)
+            planes.append(transformed_hkl)
         
-    identical_hkl[miller] = planes.copy()
+    identical_hkl[hkl] = planes.copy()
 
 
 
