@@ -8,7 +8,7 @@ from typing import Tuple, Dict, List, Optional
 # -----------------------------
 # Inputs
 # -----------------------------
-csv = "../surface_energy_data.csv"
+csv = "../surface_energy_data/surface_energy_data.csv"
 mu_col = "delta_mu_S"
 miller_col = "miller_index"
 gamma_col = "surface_energy_J_per_m2"
