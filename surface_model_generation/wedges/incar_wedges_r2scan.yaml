@@ -1,0 +1,48 @@
+# INCAR tags for wedge single-point calculations (r2SCAN)
+#
+# Passed to MPScanRelaxSet as user_incar_settings. The following tags are set
+# automatically by MPScanRelaxSet and are not listed here:
+#   ALGO = All, ISPIN = 2, LASPH = True, LMAXMIX = 4, LORBIT = 11,
+#   METAGGA = R2scan, PREC = Accurate
+#
+# null = remove the MPScanRelaxSet default from INCAR.
+# AMIN = 0.01 is added by generate_vasp_inputs when any lattice constant >= 50 Å.
+# MAGMOM is written from the site magnetic moments of the structure.
+
+# start setting
+ISTART: 1
+
+# k-points value and meshing grid
+KSPACING: 0.25
+KGAMMA: true
+
+# electronic relaxation
+ENCUT: 520
+ENAUG: null
+NELM: 500
+NELMIN: 4
+EDIFF: 1.0e-6
+LREAL: false
+
+# ionic relaxation (single point)
+IBRION: -1
+NSW: 1
+ISIF: 2
+ISYM: 0
+EDIFFG: -0.02
+POTIM: 0.25
+
+# smearing method
+ISMEAR: 0
+SIGMA: 0.05
+
+# mixing algorithm and parallelization
+LMIXTAU: true
+NCORE: 4          # depends on the cluster; adjust before submitting
+
+# outputs setting
+LWAVE: false
+LCHARG: false
+LVTOT: null
+LAECHG: null
+LELF: null
