@@ -4,7 +4,7 @@ import csv
 from pymatgen.core.surface import Structure
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = SCRIPT_DIR.parents[2]
+PROJECT_ROOT = SCRIPT_DIR.parents[3]
 mns_str_path = PROJECT_ROOT / "r2SCAN_optimized_MnS_polymorphs" / "RS_MnS" / "CONTCAR"
 rs_MnS = Structure.from_file(mns_str_path)
 
