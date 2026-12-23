@@ -1,11 +1,11 @@
-import os
 from pathlib import Path
 import csv
 
 from pymatgen.core.surface import Structure
 
-parent_two_levels = Path.cwd().parents[1]
-mns_str_path = os.path.join(parent_two_levels, "bulk_structures/RS-MnS/r2SCAN/CONTCAR")
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = SCRIPT_DIR.parents[2]
+mns_str_path = PROJECT_ROOT / "r2SCAN_optimized_MnS_polymorphs" / "RS_MnS" / "CONTCAR"
 rs_MnS = Structure.from_file(mns_str_path)
 
 hkl_list = {
@@ -59,7 +59,7 @@ for idx, hkl in enumerate(hkl_list):
 
 
 
-output_csv = Path("./identical_hkl.csv")
+output_csv = SCRIPT_DIR / "identical_hkl.csv"
 
 with output_csv.open("w", newline="") as f:
     writer = csv.writer(f)
