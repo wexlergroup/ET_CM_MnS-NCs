@@ -1,4 +1,3 @@
-import os
 from pathlib import Path
 import numpy as np
 import csv
@@ -6,8 +5,9 @@ import csv
 from pymatgen.core.structure import Structure
 
 
-parent_two_levels = Path.cwd().parents[2]
-mns_str_path = os.path.join(parent_two_levels, "bulk_structures/RS-MnS/r2SCAN/CONTCAR")
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = SCRIPT_DIR.parents[3]
+mns_str_path = PROJECT_ROOT / "r2SCAN_optimized_MnS_polymorphs" / "RS_MnS" / "CONTCAR"
 rs_MnS = Structure.from_file(mns_str_path)
 
 recp_symm_ops = rs_MnS.lattice.get_recp_symmetry_operation(1e-5)
@@ -78,7 +78,7 @@ rs_331_Mn = 0.142426199823664            # eV/(Å^2) at Delta_mu is 0
 
 delta_mu_S_list = np.linspace(-2.2, -0.1, 100)
 rows = []
-csv_path = "surface_energy_data.csv"
+csv_path = SCRIPT_DIR / "surface_energy_data.csv"
 
 for delta_mu_S in delta_mu_S_list:
     # chemical potential independent surface energies in J/m^2
