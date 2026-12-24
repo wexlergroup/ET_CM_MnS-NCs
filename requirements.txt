@@ -1,5 +1,5 @@
 # Required Python packages for visualizing data of the work 
-# "Equilibrium Thermochemistry and Crystallographic Morphology of Polymorphic Manganese Sulfide Nanocrystals"
+# "Equilibrium Thermochemistry and Crystallographic Morphology of Manganese Sulfide Nanocrystals"
 ipykernel
 seaborn
 matplotlib
